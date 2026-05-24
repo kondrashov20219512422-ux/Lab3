@@ -364,8 +364,8 @@ sim = FDTD1D_Maxwell(
     S=0.95
 )
 
-# СПОЧАТКУ анімація
+
 sim.animate()
 
-# ПІСЛЯ закриття анімації:
+
 sim.spectrum()
